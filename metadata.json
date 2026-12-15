@@ -1,0 +1,8 @@
+{
+  "name": "Database Presensi Kehadiran Pegawai",
+  "description": "Sistem Database dan Rekapitulasi Presensi Kehadiran Pegawai Dinas Pendidikan & Sekolah secara Terperinci sesuai Standar E-Presensi BKD",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
